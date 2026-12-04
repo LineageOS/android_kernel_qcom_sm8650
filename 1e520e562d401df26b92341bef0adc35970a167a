@@ -16,6 +16,23 @@
       "message": "Thanks for comments about Documentation, I didn\u0027t see any conflict issues from git regarding that directory",
       "revId": "1e520e562d401df26b92341bef0adc35970a167a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "54928e06_fab6ad1d",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16908
+      },
+      "writtenOn": "2026-12-04T05:45:20Z",
+      "side": 1,
+      "message": "need to adapt opts-\u003ebound \u003d\u003d false usage (opts-\u003ebind_count \u003d\u003d 0?) in drivers/usb/gadget/function/f_rndis.c\nclo commit: https://github.com/LineageOS/android_kernel_qcom_sm8650/commit/3196cc14b66d381475afc67c3d6b30a9d1acdf42\nupstream change: https://android.googlesource.com/kernel/common/+/f374388891778c2f58facc0f61f2610a206a1876",
+      "revId": "1e520e562d401df26b92341bef0adc35970a167a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
