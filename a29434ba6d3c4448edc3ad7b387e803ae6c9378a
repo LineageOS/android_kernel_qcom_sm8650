@@ -33,6 +33,24 @@
       "message": "Documentation/devicetree/bindings~HEAD back",
       "revId": "a29434ba6d3c4448edc3ad7b387e803ae6c9378a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "75b88522_06dafcb1",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 19979
+      },
+      "writtenOn": "2026-12-04T03:20:47Z",
+      "side": 1,
+      "message": "Acknowledged",
+      "parentUuid": "40f14aa4_3ff13c08",
+      "revId": "a29434ba6d3c4448edc3ad7b387e803ae6c9378a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
