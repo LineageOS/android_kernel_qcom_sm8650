@@ -51,6 +51,23 @@
       "parentUuid": "54928e06_fab6ad1d",
       "revId": "1e520e562d401df26b92341bef0adc35970a167a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "58e41e45_62268a20",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 35591
+      },
+      "writtenOn": "2026-12-04T11:45:26Z",
+      "side": 1,
+      "message": "Works perfectly fine on Xiaomi sm8650",
+      "revId": "1e520e562d401df26b92341bef0adc35970a167a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
