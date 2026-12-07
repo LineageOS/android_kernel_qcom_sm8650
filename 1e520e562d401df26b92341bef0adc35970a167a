@@ -86,6 +86,23 @@
       "parentUuid": "eddef0b3_efbea5ef",
       "revId": "1e520e562d401df26b92341bef0adc35970a167a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c5f45f7f_fd98af7f",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-07T23:44:38Z",
+      "side": 1,
+      "message": "Can you add the \"Conflits: xyx\", please?",
+      "revId": "1e520e562d401df26b92341bef0adc35970a167a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
